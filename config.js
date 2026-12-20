@@ -1,2 +1,3 @@
-cons AWS_KEY ="AKIAIOSFODNN7EXAMPLE";
+const AWS_KEY ="AKIAIOSFODNN7EXAMPLE";
 module.exports = AWS_KEY;
+// Testing the Gitleaks security scan
