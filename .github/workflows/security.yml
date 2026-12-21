@@ -11,7 +11,7 @@ on:
 
 jobs:
   gitleaks:
-    name: Gitleaks secret scan
+    name: Run Gitleaks
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -20,4 +20,6 @@ jobs:
           fetch-depth: 0
 
       - name: Run Gitleaks
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
